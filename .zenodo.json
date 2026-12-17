@@ -1,0 +1,28 @@
+{
+  "title": "Complete Resolution of the $m$-ary Evolution Algebra Embedding Problem",
+  "description": "Standalone Lean 4 (v4.36.0, Init-only, zero external imports) formalization and independent Python verification resolving the embedding question for finite-dimensional commutative $m$-ary algebras into $m$-ary evolution algebras:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2609.32784",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
